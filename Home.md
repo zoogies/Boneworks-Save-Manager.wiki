@@ -7,5 +7,7 @@ For this save manager to work you do need **python 3.8.1 64 bit** installed on y
 There is an executable installer and an MSI installer, they both will install to **C:\Program Files (x86)\Yoyolick\Boneworks Save Manager**. If you would so like you can also just download the whole repo and build it for yourself instead.
 ## General Usage
 ![save manager](https://media.discordapp.net/attachments/654958807163600896/665376049915232306/example.PNG?width=547&height=469)
+## Contributions and modifications
+I tried to comment my code fairly well but I'm almost positive its illegible to anyone other than me, if you do make a contribution make a fork and ill consider merging it.
 ### Disclaimers
 By downloading this you acknowledge that I am not liable to any damage to save data if it should occur.
