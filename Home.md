@@ -4,7 +4,7 @@ Have you ever played Boneworks and wanted to be able to switch between multiple 
 ## Prerequisites
 For this application to work, you need to have windows 10 installed as well as boneworks installed on steam. **It does not matter if you have the ost or not, it will work regardless**.
 ## Installation
-There is an MSI installer under the [releases tab](https://github.com/Yoyolick/Boneworks-Save-Manager/releases), it will install to **C:\Program Files (x86)\Yoyolick\BSM**. If you would so like you can also just download the whole repo and build it for yourself instead. Upon launching BSM, it will install necessary application data to **C:\Users\USERNAME\Documents\BSM**. The installer will also place a shortcut on your start menu and desktop.
+There is an MSI installer under the [releases tab](https://github.com/Yoyolick/Boneworks-Save-Manager/releases), that will install to **C:\Program Files (x86)\Yoyolick\BSM**. If you would so like you can also just download the whole repo and build it for yourself instead. Upon launching BSM, it will install necessary application data to **C:\Users\USERNAME\Documents\BSM**. The installer will also place a shortcut on your start menu and desktop.
 ## General Usage
 ![gui image](https://i.ibb.co/v43N243/forgithubpage.png)
 ### Boneworks path
