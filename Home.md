@@ -17,6 +17,6 @@ Upon installation, you wont have any profiles present. I recommend you immediate
 ## Contributions and modifications
 I tried to comment my code fairly well but I'm almost positive its illegible to anyone other than me, if you do make a contribution make a fork and ill consider merging it.
 ## Support
-If you would like to support this project and throw me a few dollars, you can do so [here](paypal.me/ryzmuda). This is obviously not required but tips are appreciated 😄
+If you would like to support this project and throw me a few dollars, you can do so at paypal.me/ryzmuda. This is obviously not required but tips are appreciated 😄
 ### Disclaimers
 By downloading this you acknowledge that I am not liable to any damage to save data if it should occur.
