@@ -1,1 +1,1 @@
-### Thanks for taking a look at my save manager and supporting it, it means a lot to me.
+### Thanks for taking a look at my save manager :)
