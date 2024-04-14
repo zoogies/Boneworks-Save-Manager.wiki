@@ -9,7 +9,7 @@ https://www.youtube.com/watch?v=w9Sd0vWI3rQ
 This application has been developed for the steam release of boneworks, there is currently no release for the oculus version. If you would like one please open an issue and I’ll consider working on it.
 
 ## Installation
-Under the releases tab you will find a .exe for BSM v1.2 which is what you want to download. If you would like you can also just download the whole repo and build it for yourself instead. Upon launching BSM, it will install necessary application data to **C:\Users\USERNAME\Documents\BSM**. You may get a warning when downloading or launching BSM, please see below for the reason this occurs.
+Under the releases tab you will find a .exe for BSM v1.3 which is what you want to download. If you would like you can also just download the whole repo and build it for yourself instead. Upon launching BSM, it will install necessary application data to **C:\Users\USERNAME\Documents\BSM**. You may get a warning when downloading or launching BSM, please see below for the reason this occurs.
 ### Why does BSM need elevated privileges when I launch it?
 BSM needs an elevated level of privilege when you run it because the directory that boneworks data is stored in is protected and BSM will otherwise not be able to manipulate the files to manage your saves.
 
@@ -31,7 +31,7 @@ Once you have different profiles created, you can pick a profile from the drop-d
 I tried to comment my code fairly well but I'm almost positive its illegible to anyone other than me, if you do make a contribution make a pull request and ill check it out.
 
 ## Support
-If you would like to support this project you can do so at **paypal.me/ryzmuda**. 
+If you would like to support this project, give it a star! (And maybe check out some other (and more modern) projects that I maintain!)
 
 ### Disclaimers
 By downloading this you acknowledge that I am not liable to any damage to save data if it should occur.
